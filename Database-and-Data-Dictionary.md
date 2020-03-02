@@ -1,1 +1,10 @@
-Welcome to the shopping-cart wiki!
+# Database Name : toy
+### Table name : product
+| **Name**  | **Type**     | **Description**  | **Example** |
+| ----------|:------------ |:---------------- |:-----------:|
+| id | number | | |
+| product_name | | | |
+Collapse
+
+
+
