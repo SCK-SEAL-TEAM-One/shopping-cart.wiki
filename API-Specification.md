@@ -2,7 +2,7 @@
 ### คำอธิบาย
 
 
-### URL: /v1/product
+### URL: /api/v1/product
 ### METHOD: GET
 
 
@@ -33,3 +33,173 @@
 |---------|----------|--------|
 | id | int | รหัสสินค้า |
 | product_name | string | ชื่อสินค้า |
+| product_price | decimal | ราคาสินค้า |
+| product_image | string | รูปภาพสินค้า |
+
+
+## API: Product Detail
+### คำอธิบาย
+
+
+### URL: /api/v1/product/:id
+### METHOD: GET
+
+
+#### Response
+##### Header
+```json
+{
+    "content-type": "application/json",
+}
+```
+
+##### Body
+```json
+// Success (status code: 200)
+{
+    "product_name" : "43 Piece Dinner Set",
+    "product_price" : 10.00,
+    "product_quantify" : 1,
+    "product_brand" : "CoolKidz",
+    "product_image" : "/43-piece-dinner-set.png"      
+}
+```
+
+| **Name**  | **Type**     | **Description**  |
+|---------|----------|--------|
+| product_name | string | ชื่อสินค้า |
+| product_price | decimal | ราคาสินค้า |
+| product_quantity | int | จำนวนสินค้า |
+| product_brand | string | ยี่ห้อสินค้า |
+| product_image | string | รูปภาพสินค้า |
+
+## API : Confirm Payment
+### คำอธิบาย
+		
+
+### URL : /api/v1/confirmPayment				
+### METHOD: POST
+
+#### Request
+##### Header
+```json
+{
+    "accept": "application/json"
+}
+```
+##### Body
+```json
+// Success (status code: 200)
+{
+    "payment_type" : "credit",
+    "type" : "visa",
+    "card_number" : "4719700591590995",
+    "cvv" : "752",
+    "expired_month" : "7",
+    "expired_year" : "20",
+    "card_name" : "Karnwat Wongudom",
+    "total_price" : 104.95,
+}
+```
+| **Name**  | **Type**     | **Description**  |
+|---------|----------|--------|
+| payment_type | string | วิธีการชำระเงิน|
+| type | string | ประเภทบัตร |
+| card_number | string | หมายเลขบัตร |
+| cvv | string | ยี่ห้อสินค้า |
+| expired_month | int | เดือนที่หมดอายุของบัตร |
+| expired_year | int | ปีที่หมดอายุของบัตร |
+| card_name | string | ชื่อผู้ถือบัตร |
+| total_price | decimal | ราคารวม |
+
+#### Response
+##### Header
+```json
+{
+    "content-type": "application/json",
+}
+```
+
+##### Body
+```json
+// Success (status code: 200)
+{
+    "notify_message" : "วันเวลาที่ชำระเงิน  1/3/2563 13:30:00  หมายเลขคำสั่งซื้อ 8004359103  คุณสามารถติดตามสินค้าผ่านช่องทาง Kerry ด้วยหมายเลข 1785261900"
+}
+```
+| **Name**  | **Type**     | **Description**  |
+|---------|----------|--------|
+| notify_message | string | ข้อความแจ้งเตือน |
+
+
+
+
+## API : Submit Order
+### คำอธิบาย
+		
+
+### URL : /api/v1/submitOrder			
+### METHOD: POST
+
+#### Request
+##### Header
+```json
+{
+    "accept": "application/json"
+}
+```
+##### Body
+```json
+// Success (status code: 200)
+{
+    "cart" : [
+        { 
+          "product_id": 1,
+          "quantity": 1,
+        }
+       ],
+    "shipping_method" : 1,
+    "shipping_address" : "405/37 ถ.มหิดล",
+    "shipping_sub_district" : "ต.ท่าศาลา",
+    "shipping_district" : "อ.เมือง",
+    "shipping_province" : "จ.เชียงใหม่",
+    "shipping_zip_code" : "50000",
+    "recipient_name" : "ณัฐญา ชุติบุตร",
+    "recipient_phone_number" : "0970809292",
+}
+```
+| **Name**  | **Type**     | **Description**  |
+|---------|----------|--------|
+| cart | object | ตะกร้าสินค้า |
+| product_id | int | หมายเลขคำสั่งซื้อ |
+| quantity | int | จำนวนสินค้า |
+| shipping_method | int | วิธีการจัดส่ง |
+| shipping_address | string | ที่อยู่ |
+| shipping_sub_district | string | ตำบล |
+| shipping_district | string | อำเภอ |
+| shipping_province | string | จังหวัด |
+| shipping_zip_code | string | รหัสไปรษณีย์ |
+| recipient_name | string | ชื่อผู้รับ |
+| recipient_phone_number | string | เบอร์โทรศัพท์ |
+
+#### Response
+##### Header
+```json
+{
+    "content-type": "application/json",
+}
+```
+
+##### Body
+```json
+// Success (status code: 200)
+{
+    "order_id" : "8004359103",
+    "total_price" : 104.95
+}
+```
+| **Name**  | **Type**     | **Description**  |
+|---------|----------|--------|
+| order_id | int | รหัสคำสั่งซื้อ |
+| total_price | decimal | ราคารวม |
+
