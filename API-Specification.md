@@ -95,7 +95,7 @@
           "quantity": 1,
         }
        ],
-    "shipping_method" : 1,
+    "shipping_method" : "Kerry",
     "shipping_address" : "405/37 ถ.มหิดล",
     "shipping_sub_district" : "ต.ท่าศาลา",
     "shipping_district" : "อ.เมือง",
@@ -111,7 +111,7 @@
 | cart | object | ตะกร้าสินค้า |
 | product_id | int | หมายเลขคำสั่งซื้อ |
 | quantity | int | จำนวนสินค้า |
-| shipping_method | int | วิธีการจัดส่ง |
+| shipping_method | string | วิธีการจัดส่ง |
 | shipping_address | string | ที่อยู่ |
 | shipping_sub_district | string | ตำบล |
 | shipping_district | string | อำเภอ |
