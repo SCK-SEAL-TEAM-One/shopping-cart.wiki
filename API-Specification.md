@@ -1,10 +1,9 @@
 ## API: Search
 ### คำอธิบาย
-
+สำหรับไว้ใช้ค้นหาสินค้า
 
 ### URL: /api/v1/product
 ### METHOD: GET
-
 
 #### Response
 ##### Header
@@ -39,11 +38,10 @@
 
 ## API: Product Detail
 ### คำอธิบาย
-
+สำหรับแสดงข้อมูลของสินค้าชิ้นนั้น
 
 ### URL: /api/v1/product/:id
 ### METHOD: GET
-
 
 #### Response
 ##### Header
@@ -73,9 +71,80 @@
 | product_brand | string | ยี่ห้อสินค้า |
 | product_image | string | รูปภาพสินค้า |
 
+## API : Submit Order
+### คำอธิบาย
+ยืนยันการสั่งซื้อสินค้า โดยจะส่งข้อมูลสินค้าและที่อยู่ในการจัดส่ง		
+
+### URL : /api/v1/submitOrder			
+### METHOD: POST
+
+#### Request
+##### Header
+```json
+{
+    "accept": "application/json"
+}
+```
+##### Body
+```json
+// Success (status code: 200)
+{
+    "cart" : [
+        { 
+          "product_id": 1,
+          "quantity": 1,
+        }
+       ],
+    "shipping_method" : 1,
+    "shipping_address" : "405/37 ถ.มหิดล",
+    "shipping_sub_district" : "ต.ท่าศาลา",
+    "shipping_district" : "อ.เมือง",
+    "shipping_province" : "จ.เชียงใหม่",
+    "shipping_zip_code" : "50000",
+    "recipient_name" : "ณัฐญา ชุติบุตร",
+    "recipient_phone_number" : "0970809292",
+}
+```
+
+| **Name**  | **Type**     | **Description**  |
+|---------|----------|--------|
+| cart | object | ตะกร้าสินค้า |
+| product_id | int | หมายเลขคำสั่งซื้อ |
+| quantity | int | จำนวนสินค้า |
+| shipping_method | int | วิธีการจัดส่ง |
+| shipping_address | string | ที่อยู่ |
+| shipping_sub_district | string | ตำบล |
+| shipping_district | string | อำเภอ |
+| shipping_province | string | จังหวัด |
+| shipping_zip_code | string | รหัสไปรษณีย์ |
+| recipient_name | string | ชื่อผู้รับ |
+| recipient_phone_number | string | เบอร์โทรศัพท์ |
+
+#### Response
+##### Header
+```json
+{
+    "content-type": "application/json",
+}
+```
+
+##### Body
+```json
+// Success (status code: 200)
+{
+    "order_id" : "8004359103",
+    "total_price" : 104.95
+}
+```
+| **Name**  | **Type**     | **Description**  |
+|---------|----------|--------|
+| order_id | int | รหัสคำสั่งซื้อ |
+| total_price | decimal | ราคารวม |
+
+
 ## API : Confirm Payment
 ### คำอธิบาย
-		
+ยืนยันการชำระเงิน โดยจะส่งข้อมูลการชำระเงินเพื่อนำไปตัดเงินที่ธนาคารและส่งข้อมูลที่อยู่ในการจัดส่งให้กับทางขนส่งสินค้า
 
 ### URL : /api/v1/confirmPayment				
 ### METHOD: POST
@@ -130,76 +199,4 @@
 | **Name**  | **Type**     | **Description**  |
 |---------|----------|--------|
 | notify_message | string | ข้อความแจ้งเตือน |
-
-
-
-
-## API : Submit Order
-### คำอธิบาย
-		
-
-### URL : /api/v1/submitOrder			
-### METHOD: POST
-
-#### Request
-##### Header
-```json
-{
-    "accept": "application/json"
-}
-```
-##### Body
-```json
-// Success (status code: 200)
-{
-    "cart" : [
-        { 
-          "product_id": 1,
-          "quantity": 1,
-        }
-       ],
-    "shipping_method" : 1,
-    "shipping_address" : "405/37 ถ.มหิดล",
-    "shipping_sub_district" : "ต.ท่าศาลา",
-    "shipping_district" : "อ.เมือง",
-    "shipping_province" : "จ.เชียงใหม่",
-    "shipping_zip_code" : "50000",
-    "recipient_name" : "ณัฐญา ชุติบุตร",
-    "recipient_phone_number" : "0970809292",
-}
-```
-| **Name**  | **Type**     | **Description**  |
-|---------|----------|--------|
-| cart | object | ตะกร้าสินค้า |
-| product_id | int | หมายเลขคำสั่งซื้อ |
-| quantity | int | จำนวนสินค้า |
-| shipping_method | int | วิธีการจัดส่ง |
-| shipping_address | string | ที่อยู่ |
-| shipping_sub_district | string | ตำบล |
-| shipping_district | string | อำเภอ |
-| shipping_province | string | จังหวัด |
-| shipping_zip_code | string | รหัสไปรษณีย์ |
-| recipient_name | string | ชื่อผู้รับ |
-| recipient_phone_number | string | เบอร์โทรศัพท์ |
-
-#### Response
-##### Header
-```json
-{
-    "content-type": "application/json",
-}
-```
-
-##### Body
-```json
-// Success (status code: 200)
-{
-    "order_id" : "8004359103",
-    "total_price" : 104.95
-}
-```
-| **Name**  | **Type**     | **Description**  |
-|---------|----------|--------|
-| order_id | int | รหัสคำสั่งซื้อ |
-| total_price | decimal | ราคารวม |
 
