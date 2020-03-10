@@ -10,4 +10,3 @@
 | docker | [18.03.0 Community Edition ขึ้นไป](https://docs.docker.com/install/) | ใช้สำหรับสร้างและรัน Container ของ Insurance Gateway |
 | newman | [4.0.0 ขึ้นไป](https://www.npmjs.com/package/newman) | ใช้สำหรับรัน Acceptance Test เป็น Postman ในเวอร์ชันของ Command Line Interface |
 | go | [1.12 ขึ้นไป](https://golang.org/dl/) | ใช้สำหรับรัน Unit Test, Build เป็น Binary File |
-| wkhtmltopdf | [0.12.5](https://wkhtmltopdf.org/downloads.html) | ใช้สำหรับ generate file PDF |
