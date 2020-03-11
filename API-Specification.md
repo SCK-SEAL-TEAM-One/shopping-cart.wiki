@@ -30,6 +30,7 @@
 
 | **Name**  | **Type**     | **Description**  |
 |---------|----------|--------|
+| total | int | จำนวนสินค้า |
 | id | int | รหัสสินค้า |
 | product_name | string | ชื่อสินค้า |
 | product_price | decimal | ราคาสินค้า |
