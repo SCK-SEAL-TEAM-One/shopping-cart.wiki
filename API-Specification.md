@@ -9,7 +9,7 @@
 ##### Header
 ```json
 {
-    "content-type": "application/json",
+    "Content-Type": "application/json"
 }
 ```
 
@@ -48,7 +48,7 @@
 ##### Header
 ```json
 {
-    "content-type": "application/json",
+    "Content-Type": "application/json"
 }
 ```
 
@@ -83,7 +83,7 @@
 ##### Header
 ```json
 {
-    "accept": "application/json"
+    "Content-Type": "application/json"
 }
 ```
 ##### Body
@@ -93,7 +93,7 @@
     "cart" : [
         { 
           "product_id": 1,
-          "quantity": 1,
+          "quantity": 1
         }
        ],
     "shipping_method" : "Kerry",
@@ -103,7 +103,7 @@
     "shipping_province" : "จ.เชียงใหม่",
     "shipping_zip_code" : "50000",
     "recipient_name" : "ณัฐญา ชุติบุตร",
-    "recipient_phone_number" : "0970809292",
+    "recipient_phone_number" : "0970809292"
 }
 ```
 
@@ -125,7 +125,7 @@
 ##### Header
 ```json
 {
-    "content-type": "application/json",
+    "Content-Type": "application/json"
 }
 ```
 
@@ -154,7 +154,7 @@
 ##### Header
 ```json
 {
-    "accept": "application/json"
+    "Content-Type": "application/json"
 }
 ```
 ##### Body
@@ -168,7 +168,7 @@
     "expired_month" : "7",
     "expired_year" : "20",
     "card_name" : "Karnwat Wongudom",
-    "total_price" : 104.95,
+    "total_price" : 104.95
 }
 ```
 | **Name**  | **Type**     | **Description**  |
@@ -186,7 +186,7 @@
 ##### Header
 ```json
 {
-    "content-type": "application/json",
+    "Content-Type": "application/json"
 }
 ```
 
