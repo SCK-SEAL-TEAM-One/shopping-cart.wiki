@@ -21,7 +21,7 @@
     "products" : [
         {   "id" : 1,
             "product_name" : "43 Piece Dinner Set",
-            "product_price" : 10.00,
+            "product_price" : 12.95,
             "product_image" : "/43-piece-dinner-set.png"
         }
     ]
@@ -57,7 +57,7 @@
 // Success (status code: 200)
 {
     "product_name" : "43 Piece Dinner Set",
-    "product_price" : 10.00,
+    "product_price" : 12.95,
     "product_quantify" : 1,
     "product_brand" : "CoolKidz",
     "product_image" : "/43-piece-dinner-set.png"      
@@ -134,7 +134,7 @@
 // Success (status code: 200)
 {
     "order_id" : "8004359103",
-    "total_price" : 104.95
+    "total_price" : 14.95
 }
 ```
 | **Name**  | **Type**     | **Description**  |
@@ -169,7 +169,7 @@
     "expired_month" : "7",
     "expired_year" : "20",
     "card_name" : "Karnwat Wongudom",
-    "total_price" : 104.95
+    "total_price" : 14.95
 }
 ```
 | **Name**  | **Type**     | **Description**  |
