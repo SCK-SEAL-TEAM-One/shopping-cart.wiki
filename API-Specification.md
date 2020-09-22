@@ -17,14 +17,21 @@
 ```json
 // Success (status code: 200)
 {
-    "total" : 1,
-    "products" : [
-        {   "id" : 1,
-            "product_name" : "43 Piece Dinner Set",
-            "product_price" : 12.95,
-            "product_image" : "/43-piece-dinner-set.png"
-        }
-    ]
+  "total": 2,
+  "products": [
+    {
+      "id": 1,
+      "product_name": "Balance Training Bicycle",
+      "product_price": 119.95,
+      "product_image": "/Balance_Training_Bicycle.png"
+    },
+    {
+      "id": 2,
+      "product_name": "43 Piece dinner Set",
+      "product_price": 12.95,
+      "product_image": "/43_Piece_dinner_Set.png"
+    }
+  ]
 }
 ```
 
