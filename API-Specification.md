@@ -63,11 +63,12 @@
 ```json
 // Success (status code: 200)
 {
-    "product_name" : "43 Piece Dinner Set",
-    "product_price" : 12.95,
-    "product_quantify" : 1,
-    "product_brand" : "CoolKidz",
-    "product_image" : "/43-piece-dinner-set.png"      
+  "id": 2,
+  "product_name": "43 Piece dinner Set",
+  "product_price": 12.95,
+  "product_image": "/43_Piece_dinner_Set.png",
+  "quantity": 7,
+  "product_brand": "CoolKidz"
 }
 ```
 
@@ -93,9 +94,9 @@
     "Content-Type": "application/json"
 }
 ```
+
 ##### Body
 ```json
-// Success (status code: 200)
 {
     "cart" : [
         { 
@@ -140,8 +141,8 @@
 ```json
 // Success (status code: 200)
 {
-    "order_id" : "8004359103",
-    "total_price" : 14.95
+    "order_id": 8004359122,
+    "total_price": 121.95
 }
 ```
 | **Name**  | **Type**     | **Description**  |
@@ -166,21 +167,21 @@
 ```
 ##### Body
 ```json
-// Success (status code: 200)
 {
-    "order_id" : "8004359105",
+    "order_id" : 8004359123,
     "payment_type" : "credit",
     "type" : "visa",
     "card_number" : "4719700591590995",
     "cvv" : "752",
-    "expired_month" : "7",
-    "expired_year" : "20",
+    "expired_month" : 7,
+    "expired_year" : 20,
     "card_name" : "Karnwat Wongudom",
     "total_price" : 14.95
 }
 ```
 | **Name**  | **Type**     | **Description**  |
 |---------|----------|--------|
+| order_id | int | เลขของออเดอร์
 | payment_type | string | วิธีการชำระเงิน|
 | type | string | ประเภทบัตร |
 | card_number | string | หมายเลขบัตร |
@@ -202,7 +203,7 @@
 ```json
 // Success (status code: 200)
 {
-    "notify_message" : "วันเวลาที่ชำระเงิน  1/3/2563 13:30:00  หมายเลขคำสั่งซื้อ 8004359103  คุณสามารถติดตามสินค้าผ่านช่องทาง Kerry ด้วยหมายเลข 1785261900"
+    "notify_message": "วันเวลาที่ชำระเงิน 1/3/2020 13:30:00 หมายเลขคำสั่งซื้อ 8004359123 คุณสามารถติดตามสินค้าผ่านช่องทาง Kerry หมายเลข 1785261900"
 }
 ```
 | **Name**  | **Type**     | **Description**  |
