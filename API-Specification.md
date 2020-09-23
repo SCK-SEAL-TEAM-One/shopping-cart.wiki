@@ -100,7 +100,7 @@
 {
     "cart" : [
         { 
-          "product_id": 1,
+          "product_id": 2,
           "quantity": 1
         }
        ],
