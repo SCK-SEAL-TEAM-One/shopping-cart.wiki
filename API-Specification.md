@@ -7,11 +7,6 @@
 
 #### Response
 ##### Header
-```json
-{
-    "Content-Type": "application/json"
-}
-```
 
 ##### Body
 ```json
@@ -55,7 +50,7 @@ status code : 200
 ##### Header
 ```json
 {
-    "Content-Type": "application/json"
+    "Accept": "application/json"
 }
 ```
 
