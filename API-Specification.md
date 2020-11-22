@@ -15,23 +15,23 @@
 
 ##### Body
 ```json
-// Success (status code: 200)
+status code : 200
 {
-  "total": 2,
-  "products": [
-    {
-      "id": 1,
-      "product_name": "Balance Training Bicycle",
-      "product_price": 119.95,
-      "product_image": "/Balance_Training_Bicycle.png"
-    },
-    {
-      "id": 2,
-      "product_name": "43 Piece dinner Set",
-      "product_price": 12.95,
-      "product_image": "/43_Piece_dinner_Set.png"
-    }
-  ]
+    "total": 2,
+    "products": [
+        {
+            "id": 1,
+            "product_name": "Balance Training Bicycle",
+            "product_price": 119.95,
+            "product_image": "/Balance_Training_Bicycle.png"
+        },
+        {
+            "id": 2,
+            "product_name": "43 Piece dinner Set",
+            "product_price": 12.95,
+            "product_image": "/43_Piece_dinner_Set.png"
+        }
+    ]
 }
 ```
 
@@ -61,14 +61,14 @@
 
 ##### Body
 ```json
-// Success (status code: 200)
+status code : 200
 {
-  "id": 2,
-  "product_name": "43 Piece dinner Set",
-  "product_price": 12.95,
-  "product_image": "/43_Piece_dinner_Set.png",
-  "quantity": 7,
-  "product_brand": "CoolKidz"
+    "id": 2,
+    "product_name": "43 Piece dinner Set",
+    "product_price": 12.95,
+    "product_image": "/43_Piece_dinner_Set.png",
+    "quantity": 10,
+    "product_brand": "CoolKidz"
 }
 ```
 
@@ -98,20 +98,20 @@
 ##### Body
 ```json
 {
-    "cart" : [
-        { 
-          "product_id": 2,
-          "quantity": 1
-        }
-       ],
-    "shipping_method" : "Kerry",
-    "shipping_address" : "405/37 ถ.มหิดล",
-    "shipping_sub_district" : "ต.ท่าศาลา",
-    "shipping_district" : "อ.เมือง",
-    "shipping_province" : "จ.เชียงใหม่",
-    "shipping_zip_code" : "50000",
-    "recipient_name" : "ณัฐญา ชุติบุตร",
-    "recipient_phone_number" : "0970809292"
+	"cart":[
+		{
+			"product_id": 2,
+			"quantity": 1
+		}
+	],
+	"shipping_method": "Kerry",
+	"shipping_address": "405/37 ถ.มหิดล",
+	"shipping_sub_district": "ท่าศาลา",
+	"shipping_district": "เมือง",
+	"shipping_province": "เชียงใหม่",
+	"shipping_zip_code": "50000",
+	"recipient_name": "ณัฐญา ชุติบุตร",
+	"recipient_phone_number": "0970809292"
 }
 ```
 
@@ -139,12 +139,13 @@
 
 ##### Body
 ```json
-// Success (status code: 200)
+status code : 200
 {
     "order_id": 8004359122,
-    "total_price": 121.95
+    "total_price": 14.95
 }
 ```
+
 | **Name**  | **Type**     | **Description**  |
 |---------|----------|--------|
 | order_id | int | รหัสคำสั่งซื้อ |
