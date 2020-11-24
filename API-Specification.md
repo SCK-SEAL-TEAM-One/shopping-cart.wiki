@@ -1,6 +1,6 @@
-## API: Search
+## API Product list
 ### คำอธิบาย
-สำหรับไว้ใช้ค้นหาสินค้า
+สำหรับไว้แสดงรายการสินค้า
 
 ### URL: /api/v1/product
 ### METHOD: GET
@@ -44,6 +44,7 @@ status code : 200
 สำหรับแสดงข้อมูลของสินค้าชิ้นนั้น
 
 ### URL: /api/v1/product/:id
+> Example: /api/v1/product/2
 ### METHOD: GET
 
 #### Response
