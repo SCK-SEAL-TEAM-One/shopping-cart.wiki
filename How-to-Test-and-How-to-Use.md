@@ -72,8 +72,12 @@ robot atdd/ui/shopping_cart_success.robot
 
 ### วิธีการใช้ Script make files
 
-1. `make frontend` เป็นคำสั่งรวมของ install_dependency_frontend code_analys_frontend run_unittest_frontend build_frontend ของ Front-end
-2. `make backend` เป็นคำสั่งรวมของ code_analys_backend run_unittest_backend run_integratetest_backend build_backend 
+1. `make frontend` เป็นคำสั่งรวมของ Front-end ที่ประกอบไปด้วยคำสั่งดังนี้
+   - install_dependency_frontend 
+   - code_analys_frontend 
+   - run_unittest_frontend 
+   - build_frontend
+2. `make backend` เป็นคำสั่งรวมของ Back-end code_analys_backend run_unittest_backend run_integratetest_backend build_backend 
 3. `make run_robot` เป็นคำสั่ง run test ของ Acceptance Test(UI)
 4. `make run_newman` เป็นคำสั่ง run test ของ Acceptance Test(API)
 5. `make start_service`  เป็นคำสั่ง start service ของ docker
