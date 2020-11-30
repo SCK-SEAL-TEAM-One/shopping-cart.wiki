@@ -5,6 +5,7 @@
 - [Automation Works: Build, Test and Deployment](#automation-works-build-test-and-deployment)
 - [Architecture](#architecture)
 - [Project Structure](#project-structure)
+- [Backlog](#backlog)
 # New Idea
 ## ส่วนงานที่เกี่ยวกับ Application
 - ปรับตัว Compile Code Style ให้เป็นไปตาม Coding Convention ของทีม
@@ -122,3 +123,14 @@ SHOPPING-CART
    |__ store-web-store-service.json
    |__ store-service-payment-service.json
 ```
+
+# Backlog
+- ปรับ Front-End ให้ต่อกับ API จริง
+- Shopping gateway ปรับเลข Tracking ให้ + 1
+- เพิ่มรูปสินค้าสำหรับแสดงใน Front-End (Hard url ให้ชื่อตรงกับ DB)
+- ปรับ Front-End ให้รองรับเรื่องสินค้าหมด
+- ปรับเรื่อง Http Status Code + Message แจ้ง ของ case หาสินค้าไม่เจอ (Status Code 404, Message not found)
+- ปรับเรื่องการตัด stock สินค้่าไม่ให้ติดลบ ( -1 เป็น 0)
+- แก้คำผิดในหน้า Frount-End
+- รองรับภาษาไทย, ภาษาอังกฤษ และอื่น ๆ
+- Stub ของ Shipping และ Payment เปลี่ยนจาก Stubby เป็น Mounte bank 
