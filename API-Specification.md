@@ -47,7 +47,7 @@ status code : 200
 > Example: /api/v1/product/2
 ### METHOD: GET
 
-#### Response
+#### Request
 ##### Header
 ```json
 {
@@ -55,6 +55,7 @@ status code : 200
 }
 ```
 
+#### Response
 ##### Body
 ```json
 status code : 200
