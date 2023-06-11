@@ -7,7 +7,7 @@
 
 #### Response
 ##### Header
-Content-Types: application/json
+Content-Type: application/json
 
 ##### Body
 ```json
